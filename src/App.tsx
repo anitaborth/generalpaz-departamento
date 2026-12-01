@@ -357,7 +357,7 @@ export default function App() {
           <div className="flyer-contact">
             <div className="pricing-card" aria-label="Valores del alquiler">
               <span className="pricing-label">Alquiler mensual</span>
-              <strong>$750.000</strong>
+              <strong>$700.000</strong>
               <div className="pricing-details">
                 <span>
                   Expensas <b>$260.000</b>
